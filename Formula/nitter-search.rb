@@ -1,9 +1,9 @@
 class NitterSearch < Formula
   desc "Search public X/Twitter posts via Nitter with automatic mirror fallback"
   homepage "https://github.com/shivam2014/nitter-twitter-search"
-  version "2.1.0"
-  url "https://github.com/shivam2014/nitter-twitter-search/releases/download/v2.1.0/nitter_twitter_search-2.1.0.tar.gz"
-  sha256 "5297f0fd5ea3c411f065398b0dc61325c220ce6314e08b1e3e610df97961b9ee"
+  version "2.1.1"
+  url "https://github.com/shivam2014/nitter-twitter-search/releases/download/v2.1.1/nitter_twitter_search-2.1.1.tar.gz"
+  sha256 "531022d21f590b2fe16b6ba15c9e2dcd4ad2f543021d339449544eb6c036bcab"
   license "MIT"
 
   depends_on "python@3.12"
